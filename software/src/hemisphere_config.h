@@ -204,7 +204,7 @@ AppletRegistry reg{
     DeclareApplet<ASR>{47, 0x09},
     DeclareApplet<Burst>{31, 0x04},
 //    DeclareApplet<Carpeggio>{32, 0x0a},
-//    DeclareApplet<ClockDivider>{6, 0x04},
+    DeclareApplet<ClockDivider>{6, 0x04},
     DeclareApplet<ClkToGate>{78, 0x04},
 //    DeclareApplet<ClockSkip>{28, 0x04},
     DeclareApplet<CVSeq>{95, 0x00},
